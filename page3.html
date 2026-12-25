@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <title>نموذج المكياج - الصفحة الثالثة</title>
+  <meta charset="UTF-8" />
+</head>
+<body>
+  <a href="index.html" target="_self">الصفحة الأولى</a><br>
+  <a href="page2.html" target="_self">الصفحة الثانية</a><br>
+  <a href="#form-box">الذهاب للنموذج</a><br>
+  <a href="https://www.byrdie.com/makeup-basics" target="_blank">مصدر خارجي</a><br>
+  <h1 id="form-box">نموذج الاستفسار</h1><br>
+  <form action="#" method="get" onsubmit="alert('تم إرسال النموذج بنجاح'); return false;">
+    <fieldset>
+      <legend>تواصل معنا</legend>
+      <label for="name">الاسم:</label><br>
+      <input type="text" id="name" name="name" placeholder="اكتب اسمك" required><br>
+      <label for="email">البريد الإلكتروني:</label><br>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required><br>
+      <label for="message">استفسارك عن المكياج:</label><br>
+      <textarea id="message" name="message" placeholder="اكتب هنا" required></textarea><br>
+      <input type="submit" value="إرسال">
+    </fieldset>
+  </form>
+</body>
+</html>
